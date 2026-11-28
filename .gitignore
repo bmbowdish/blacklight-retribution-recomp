@@ -1,0 +1,26 @@
+# This repo holds the port's own source: the game glue (src/game.c) and the build settings. It must never contain
+# the game itself or anything translated from it.
+
+# --- game files and code generated from the game binary ---
+orig*.exe
+gen/
+modgen/
+
+# --- build output and the Vulkan stack (only for D3D9_BACKEND=dxvk) ---
+build/
+external/
+
+# --- run output, logs, captures ---
+logs/
+*.ppm
+*.png
+
+# --- the maintainer's local automation ---
+.trigger/
+autoloop.sh
+diag*.sh
+
+# --- tooling ---
+.DS_Store
+__pycache__/
+*.bak*
