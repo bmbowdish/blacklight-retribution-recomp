@@ -14,6 +14,8 @@ Use at your own risk.**
 ## What you need
 - An Apple Silicon Mac.
 - Blacklight: Retribution installed through Steam (see *Supported game version*), set up for BLRevive.
+- The Steam client running and logged in whenever you play: the game logs in to BLRevive with a Steam ticket, and
+  without Steam it says there is no internet connection.
 - Apple's command line tools: `xcode-select --install`
 - Python 3 with Capstone for the translator: `python3 -m venv ~/recomp-venv && ~/recomp-venv/bin/pip install capstone==5.0.6`
   (the Makefile uses `~/recomp-venv`; `make PYTHON=...` picks another).
